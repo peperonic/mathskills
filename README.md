@@ -77,7 +77,7 @@ Contributions to the code are accepted under the project's AGPL licence.
 
 ## Team, in alphabetical order of first names
 - **Alexander Reiling:** Software Developer 
-- **Chiara Perrone:** Product and Education lead, Maths Teacher (Main Contact)
+- **Chiara Perrone:** Product and Education lead, Maths Teacher (Main Contact) www.linkedin.com/in/chiara-perrone-973227406
 - **Gianfranco Dbeis:** game design lead https://giandbeis.com/ 
 - **Thomas Haferlach:** technical consultant https://github.com/voodoohop/json-resume-thomash/blob/master/Thomas-Haferlach-CV-2026-09-28.pdf 
 
