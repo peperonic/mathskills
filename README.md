@@ -39,7 +39,7 @@ That's it: no server, no build step, no sign-up.
 **Learning realm:** one hexagon per topic, each with:
 
 1. **Watch:** a short video; learners choose the language.
-2. **Underworld:** a step-by-step lesson, one action at a time, with two worked examples.
+2. **Step-by-step:** a step-by-step lesson, one action at a time, with two worked examples.
 3. **Play:** a practice game.
 4. **Check again:** two new questions; both right turns the hexagon white.
 
@@ -76,10 +76,10 @@ Especially welcome:
 Contributions to the code are accepted under the project's AGPL licence.
 
 ## Team, in alphabetical order of first names
-
-- **Chiara Perrone:** product and education lead, maths teacher 
+- **Alexander Reiling:** Software Developer 
+- **Chiara Perrone:** Product and Education lead, Maths Teacher (Main Contact)
 - **Gianfranco Dbeis:** game design lead https://giandbeis.com/ 
-- **Thomas Haferlach:** technical lead https://github.com/voodoohop/json-resume-thomash/blob/master/Thomas-Haferlach-CV-2026-09-28.pdf 
+- **Thomas Haferlach:** technical consultant https://github.com/voodoohop/json-resume-thomash/blob/master/Thomas-Haferlach-CV-2026-09-28.pdf 
 
 ## Licence
 
