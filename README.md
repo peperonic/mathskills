@@ -1,5 +1,7 @@
 # MathSkills
 
+Prototype built by Chiara Perrone with AI-assisted development (Claude) to validate the concept. The funded version will be architected and developed under Alexander Reiling's expertise (software development) and Thomas Haferlach's technical lead.
+
 Tailored maths skills: a learner is tested on a handful of simple maths skills. They get a chance to demonstrate what they already know, and quickly move on to learn what they need to know better or learn from scratch. All of this happens in a learner’s chosen language, within a gamified environment called ‘Mathskills Game’.
 
 The environment itself can be put together by any teacher via a ‘Mathskills Builder’. Within the builder, a teacher can select their subject (Biology, Chemistry, Economics, Maths or Physics for now), their curriculum, their students’ languages and the topics they need students to master in order to teach that topic well.
