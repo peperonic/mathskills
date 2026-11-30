@@ -53,7 +53,7 @@ MathSkills doesn't just translate words. It also shows maths the way each langua
 
 ## Privacy
 
-- No accounts, no advertising, no tracking, no cookies.
+- No accounts, no advertising, no tracking.
 - Progress is stored only in the learner's own browser.
 - No data is sent to any server.
 
@@ -65,7 +65,7 @@ MathSkills doesn't just translate words. It also shows maths the way each langua
 
 ## Contributing
 
-This repository on **Codeberg** is the main home of the project. A copy is mirrored automatically to GitHub; please open issues and contributions here on Codeberg.
+This repository on **Github** is the main home of the project. A copy is mirrored automatically to GitHub; please open issues and contributions here on Github.
 
 Especially welcome:
 - checks and corrections of the translations by native speakers
@@ -75,10 +75,10 @@ Especially welcome:
 Contributions to the code are accepted under the project's AGPL licence.
 
 ## Team, in alphabetical order of first names
-- **Alexander Reiling:** Software Developer 
+- **Alexander Reiling:** Software Developer https://github.com/pollinations/pollinations/commits?author=alexreiling  
 - **Chiara Perrone:** Product and Education lead, Maths Teacher (Main Contact) www.linkedin.com/in/chiara-perrone-973227406
 - **Gianfranco Dbeis:** game design lead https://giandbeis.com/ 
-- **Thomas Haferlach:** technical consultant https://github.com/voodoohop/json-resume-thomash/blob/master/Thomas-Haferlach-CV-2026-09-28.pdf 
+- **Thomas Haferlach:** technical consultant for skills mapping https://github.com/voodoohop/json-resume-thomash/blob/master/Thomas-Haferlach-CV-2026-09-28.pdf 
 
 ## Licence
 
