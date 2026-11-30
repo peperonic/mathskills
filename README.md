@@ -61,7 +61,7 @@ MathSkills doesn't just translate words. It also shows maths the way each langua
 
 - A reusable diagnostic component that teachers can fill with their own questions and languages
 - A language layer for maths that adds new languages without changing the code
-- Packaging for learning platforms such as Moodle (SCORM / H5P)
+- Packaging for learning platforms such as Moodle (SCORM)
 
 ## Contributing
 
