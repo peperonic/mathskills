@@ -1,6 +1,6 @@
 # MathSkills
 
-Prototype built by Chiara Perrone with AI-assisted development (Claude) to validate the concept. The funded version will be architected and developed under Alexander Reiling's expertise (software development) and Thomas Haferlach's technical lead.
+Prototype built by Chiara Perrone with AI-assisted development (Claude) to make the concept visible. If funding is successful, the funded version will be architected and developed under Alexander Reiling's and Gianfranco Dbeis' expertise (software development and game development respectively).
 
 Tailored maths skills: a learner is tested on a handful of simple maths skills. They get a chance to demonstrate what they already know, and quickly move on to learn what they need to know better or learn from scratch. All of this happens in a learner’s chosen language, within a gamified environment called ‘Mathskills Game’.
 
@@ -45,7 +45,7 @@ That's it: no server, no build step, no sign-up.
 
 ## Languages
 
-Arabic (العربية) · Dari (دری) · English · German (Deutsch) · French (Français) · Spanish (Español) · Russian (Русский)
+Arabic (العربية) · Dari (دری) · English · German (Deutsch) · French (Français) · Spanish (Español) · Ukrainian (<span lang="uk">Українська</span>) · Turkish (<span lang="tr">Türkçe</span>)
 
 MathSkills doesn't just translate words. It also shows maths the way each language writes it: decimal comma, point or ٫, right-to-left text with maths kept left-to-right, and each country's notation (for example y = mx + b, y = kx + b).
 
